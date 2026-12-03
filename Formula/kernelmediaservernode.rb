@@ -1,17 +1,17 @@
 class Kernelmediaservernode < Formula
   desc "Remote transcoder node for Kernel Media Server"
   homepage "https://kernelmedia.tv"
-  version "0.9.4"
+  version "0.9.5"
   license "BSL-1.1"
 
   on_arm do
     url "https://api.kernelmedia.tv/downloads/public/free/darwin-arm64"
-    sha256 "f74427d998caccd433bc5fb14455fe3e9db9c086fe99f150e9b899eb24f147d1"
+    sha256 "672dd59d7a88087f11732e8f4200238427b82db799469fb997e239e41c1826c0"
   end
 
   on_intel do
     url "https://api.kernelmedia.tv/downloads/public/free/darwin-amd64"
-    sha256 "16649db8f5ee42bd978c5eba7a77de2da3c2dc325a9b91f3c4de114a94f40329"
+    sha256 "1ee52d1a530c1483cf916961bdae0cdc60d8c969bb49f12d68fe750b48a21ccd"
   end
 
   def install
